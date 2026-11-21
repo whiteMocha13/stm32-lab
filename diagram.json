@@ -1,0 +1,33 @@
+{
+    "version": 1,
+    "author": "Lab",
+    "editor": "wokwi",
+    "parts": [
+        {
+            "type": "board-stm32-bluepill",
+            "id": "stm32",
+            "top": 0,
+            "left": 0
+        },
+        {
+            "type": "wokwi-logic-analyzer",
+            "id": "logic",
+            "top": 0,
+            "left": 220
+        }
+    ],
+    "connections": [
+        [
+            "stm32:GND.1",
+            "logic:GND",
+            "black",
+            []
+        ],
+        [
+            "stm32:C13",
+            "logic:D0",
+            "green",
+            []
+        ]
+    ]
+}
